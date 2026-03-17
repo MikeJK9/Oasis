@@ -17,7 +17,6 @@ enum class ExpressionType;
  * An expression concept is a type that satisfies the following requirements:
  * - It is derived from `Expression`.
  * - It has a static `Specialize` function that returns a `std::unique_ptr<T>` and takes a `const Expression&` as an argument.
- * - It has a static `Specialize` function that returns a `std::unique_ptr<T>` and takes a `const Expression&` and a `tf::Subflow&` as arguments.
  * - It has a static `GetStaticCategory` function that returns a `uint32_t`.
  * - It has a static `GetStaticType` function that returns an `ExpressionType`.
  *
